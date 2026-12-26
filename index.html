@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Taiane Galdino Podóloga</title>
+<meta name="description" content="Podologia com Taiane Galdino na Vista Alegre, em São José do Rio Preto. Monte sua mensagem e peça um horário pelo WhatsApp.">
+<meta name="robots" content="noindex">
+<meta property="og:title" content="Taiane Galdino Podóloga">
+<meta property="og:description" content="Complete a frase e peça seu horário pelo WhatsApp. Vista Alegre, São José do Rio Preto.">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#12294B">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{--marinho:#12294B;--marinho-claro:#27457A;--gelo:#E3EDF5;--branco:#fff;--amarelo:#FFC933;--texto:#33476A}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font:400 1.0625rem/1.6 "Schibsted Grotesk",system-ui,sans-serif;color:var(--texto);background:var(--branco)}
+h1,h2,h3,p,dl,dd,ul,blockquote,figure{margin:0;padding:0}
+ul{list-style:none}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--amarelo);outline-offset:3px}
+.wrap{width:min(100% - 2.5rem,66rem);margin-inline:auto}
+.aviso{background:var(--amarelo);color:var(--marinho);text-align:center;font-size:.875rem;padding:.5rem 1rem}
+
+.abertura{background:var(--marinho);color:var(--branco);padding-block:1.5rem 3.5rem}
+.topo{display:flex;justify-content:space-between;align-items:baseline;gap:1rem;margin-bottom:clamp(2rem,6vw,4rem)}
+.nome{font-weight:700;font-size:1.125rem}
+.topo nav{display:flex;gap:1.5rem;white-space:nowrap}
+.topo nav a{text-decoration:none;padding-block:.5rem}
+.topo nav a:hover{text-decoration:underline;text-underline-offset:.3em}
+.instrucao{color:#C4D3E8;margin-bottom:1rem;font-size:1.125rem}
+.frase{font-weight:500;font-size:clamp(1.65rem,5.2vw,3.25rem);line-height:1.42;letter-spacing:-.02em;max-width:22em}
+.frase select{font:inherit;letter-spacing:inherit;line-height:1.25;color:var(--amarelo);background:transparent;border:0;border-bottom:3px solid var(--amarelo);border-radius:0;padding:0 1.05em 0 0;margin:0;cursor:pointer;appearance:none;-webkit-appearance:none;field-sizing:content;
+background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 12 8'%3E%3Cpath d='M1 1l5 5 5-5' fill='none' stroke='%23FFC933' stroke-width='2'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:right .15em center;background-size:.5em}
+.frase span{white-space:nowrap;display:inline-block}
+.frase option{color:var(--marinho);background:#fff;font-size:1rem}
+.diabetes{display:flex;gap:.75rem;align-items:center;margin-top:1.75rem;min-height:2.75rem;cursor:pointer;width:fit-content}
+.diabetes input{width:1.4rem;height:1.4rem;accent-color:var(--amarelo);margin:0;flex:none}
+.acao{display:flex;flex-wrap:wrap;align-items:center;gap:1rem 1.75rem;margin-top:1.25rem}
+.botao{display:inline-block;background:var(--amarelo);color:var(--marinho);font-weight:700;font-size:1.125rem;text-decoration:none;text-align:center;padding:1rem 1.75rem;border-radius:.4rem}
+.botao:hover{background:#FFD75F}
+.nota{color:#C4D3E8;font-size:1rem}
+.nota strong{color:#fff}
+
+section{padding-block:clamp(3rem,8vw,5.5rem)}
+h2{color:var(--marinho);font-weight:700;font-size:clamp(1.6rem,3.6vw,2.25rem);line-height:1.2;letter-spacing:-.02em;text-wrap:balance}
+.lead{max-width:36em;margin-top:.75rem}
+.lista{margin-top:2rem;border-top:1px solid #C6D5E3}
+.lista li{border-bottom:1px solid #C6D5E3}
+.lista button{all:unset;box-sizing:border-box;width:100%;cursor:pointer;display:grid;grid-template-columns:15rem 1fr auto;gap:.25rem 2rem;align-items:baseline;padding-block:1.15rem}
+.lista button:focus-visible{outline:3px solid var(--marinho);outline-offset:3px}
+.lista b{color:var(--marinho);font-size:1.2rem;font-weight:700}
+.lista i{font-style:normal;color:var(--marinho);text-decoration:underline;text-underline-offset:.3em;text-decoration-color:var(--amarelo);text-decoration-thickness:3px}
+.lista button:hover{background:#F4F8FB}
+
+.quem{background:var(--gelo)}
+.quem .wrap{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(2rem,6vw,5rem);align-items:center}
+.foto{aspect-ratio:4/5;border:2px dashed var(--marinho-claro);display:grid;place-items:center;text-align:center;padding:1.5rem;color:var(--marinho-claro)}
+.quem p+p{margin-top:1rem}
+.quem h2+p{margin-top:1rem}
+.falas{margin-top:2rem;display:grid;gap:1.25rem}
+.falas blockquote{color:var(--marinho);font-size:1.2rem;line-height:1.45;font-weight:500}
+.falas a{color:var(--marinho)}
+
+.ir{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(2rem,6vw,5rem)}
+.horas{margin-top:1.25rem;display:grid;grid-template-columns:auto 1fr;gap:.6rem 2rem}
+.horas dt{color:var(--marinho);font-weight:500}
+.ir address{font-style:normal;margin:1.25rem 0 1.5rem}
+.mapa{color:var(--marinho);font-weight:700;text-underline-offset:.3em}
+footer{background:var(--marinho);color:#C4D3E8;padding-block:1.75rem;font-size:.9375rem}
+.fixo{display:none}
+
+@media(max-width:46rem){
+ .topo nav a:first-child{display:none}
+ .frase{font-size:clamp(1.1rem,6.1vw,2.25rem);line-height:1.55}
+ .nome{font-size:1rem}
+ .acao .botao{width:100%}
+ .lista button{grid-template-columns:1fr}
+ .quem .wrap,.ir{grid-template-columns:1fr}
+ .foto{aspect-ratio:4/3}
+ .fixo{display:block;position:fixed;inset:auto 0 0;padding:.75rem 1.25rem calc(.75rem + env(safe-area-inset-bottom));background:var(--marinho);transform:translateY(110%);visibility:hidden;transition:transform .2s,visibility .2s}
+ .fixo.ver{transform:none;visibility:visible}
+ .fixo .botao{display:block;padding:.85rem}
+ footer{padding-bottom:6.5rem}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.fixo{transition:none}}
+</style>
+</head>
+<body>
+<p class="aviso">Prévia de site feita por Luiz Ceriaco para aprovação da Taiane. Ainda não é a página oficial.</p>
+
+<header class="abertura" id="mensagem">
+ <div class="wrap">
+  <div class="topo">
+   <span class="nome">Taiane Galdino Podóloga</span>
+   <nav aria-label="Seções"><a href="#atendimentos">Atendimentos</a><a href="#onde">Onde fica</a></nav>
+  </div>
+  <p class="instrucao">Toque nas partes em amarelo e peça seu horário.</p>
+  <h1 class="frase">Oi, Taiane! <span><select id="motivo" aria-label="O que você precisa">
+    <option value="unha">Estou com unha encravada</option>
+    <option value="calo">Estou com calos</option>
+    <option value="micose">Acho que tenho micose</option>
+    <option value="rachadura">Estou com rachaduras</option>
+    <option value="cuidar">Quero cuidar dos pés</option>
+    <option value="naosei">Não sei o que tenho</option>
+   </select>.</span> Posso ir <select id="dia" aria-label="Dia">
+    <option>na terça</option><option>na quarta</option><option>na quinta</option><option>na sexta</option><option>no sábado</option>
+   </select> <span><select id="hora" aria-label="Período">
+    <option>de manhã</option><option>à tarde</option><option id="noite">depois das 17h</option>
+   </select>.</span> Tem horário?</h1>
+  <label class="diabetes"><input type="checkbox" id="diab"> Tenho diabetes</label>
+  <div class="acao">
+   <a class="botao enviar" href="https://wa.me/5517988018570" target="_blank" rel="noopener">Enviar no WhatsApp</a>
+   <p class="nota"><strong>5,0 no Google</strong>, em 100 avaliações</p>
+  </div>
+ </div>
+</header>
+
+<main>
+<section id="atendimentos">
+ <div class="wrap">
+  <h2>O que a Taiane atende</h2>
+  <p class="lead">Escolha um motivo e ele entra na sua mensagem. Se não souber o nome do problema, tudo bem: é para isso que serve a avaliação.</p>
+  <ul class="lista">
+   <li><button type="button" data-m="unha"><b>Unha encravada</b><span>Quando o canto da unha dói, incha ou incomoda no sapato.</span><i>Pedir horário</i></button></li>
+   <li><button type="button" data-m="calo"><b>Calos e calosidades</b><span>Pele grossa ou dolorida nos pontos de apoio do pé.</span><i>Pedir horário</i></button></li>
+   <li><button type="button" data-m="micose"><b>Micoses</b><span>Mudança na cor, na espessura ou no formato da unha.</span><i>Pedir horário</i></button></li>
+   <li><button type="button" data-m="rachadura"><b>Rachaduras e fissuras</b><span>Calcanhar ressecado, com cortes que repuxam ao pisar.</span><i>Pedir horário</i></button></li>
+   <li><button type="button" data-m="cuidar" data-d="1"><b>Pés diabéticos</b><span>Cuidado regular e atento para quem tem diabetes.</span><i>Pedir horário</i></button></li>
+  </ul>
+ </div>
+</section>
+
+<section class="quem">
+ <div class="wrap">
+  <div class="foto">Aqui entra uma foto da Taiane atendendo</div>
+  <div>
+   <h2>Prevenção, diagnóstico e tratamento</h2>
+   <p>A Taiane Galdino cuida da saúde dos pés em um consultório na Vista Alegre.</p>
+   <p>Este espaço recebe a formação dela, os cursos e o que mais ela quiser contar.</p>
+   <div class="falas">
+    <blockquote>“Explica tudo com clareza e resolve o problema de forma rápida.”</blockquote>
+    <blockquote>“Clínica muito bem equipada e seguindo todas as regras de esterilização.”</blockquote>
+    <p>Trechos de avaliações de pacientes no <a href="https://www.google.com/maps/search/?api=1&query=Taiane%20Galdino%20Pod%C3%B3loga&query_place_id=ChIJFYfsnwhTvJQR9voimL1KJPI" target="_blank" rel="noopener">Google</a>.</p>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section id="onde">
+ <div class="wrap ir">
+  <div>
+   <h2>Horários</h2>
+   <dl class="horas"><dt>Terça a sexta</dt><dd>8h às 19h</dd><dt>Sábado</dt><dd>8h às 17h</dd><dt>Domingo e segunda</dt><dd>Fechado</dd></dl>
+  </div>
+  <div>
+   <h2>Onde fica</h2>
+   <address>Av. Sebastião Tavares da Silva, 1081, sala 1<br>Vista Alegre, São José do Rio Preto, SP</address>
+   <a class="mapa" href="https://www.google.com/maps/search/?api=1&query=Taiane%20Galdino%20Pod%C3%B3loga&query_place_id=ChIJFYfsnwhTvJQR9voimL1KJPI" target="_blank" rel="noopener">Ver no mapa</a>
+  </div>
+ </div>
+</section>
+</main>
+
+<footer><div class="wrap">Taiane Galdino Podóloga. WhatsApp (17) 98801-8570</div></footer>
+<div class="fixo"><a class="botao enviar" href="https://wa.me/5517988018570" target="_blank" rel="noopener">Enviar no WhatsApp</a></div>
+
+<script>
+const $=s=>document.querySelector(s),motivo=$('#motivo'),dia=$('#dia'),hora=$('#hora'),diab=$('#diab'),noite=$('#noite');
+function atualizar(){
+  const sab=dia.value==='no sábado';
+  noite.hidden=noite.disabled=sab;
+  if(sab&&hora.value==='depois das 17h')hora.value='à tarde';
+  const t=`Oi, Taiane! ${motivo.selectedOptions[0].text}. ${diab.checked?'Tenho diabetes. ':''}Posso ir ${dia.value} ${hora.value}. Tem horário?`;
+  document.querySelectorAll('.enviar').forEach(a=>a.href='https://wa.me/5517988018570?text='+encodeURIComponent(t));
+  if(!CSS.supports('field-sizing','content'))[motivo,dia,hora].forEach(ajustar);
+}
+const regua=document.createElement('span');regua.style.cssText='position:absolute;visibility:hidden;white-space:pre';
+function ajustar(s){regua.textContent=s.selectedOptions[0].text;s.parentNode.appendChild(regua);s.style.width=`calc(${Math.ceil(regua.getBoundingClientRect().width)}px + 1.1em)`;regua.remove()}
+[motivo,dia,hora,diab].forEach(e=>e.addEventListener('change',atualizar));
+document.querySelectorAll('[data-m]').forEach(b=>b.addEventListener('click',()=>{motivo.value=b.dataset.m;if(b.dataset.d)diab.checked=true;atualizar();$('#mensagem').scrollIntoView();motivo.focus({preventScroll:true})}));
+new IntersectionObserver(([e])=>$('.fixo').classList.toggle('ver',!e.isIntersecting)).observe($('.acao'));
+addEventListener('resize',atualizar);document.fonts.ready.then(atualizar);atualizar();
+</script>
+</body>
+</html>
